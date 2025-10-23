@@ -1,0 +1,6 @@
+@AuthProto_HostAddress = http://localhost:5223
+
+GET {{AuthProto_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
